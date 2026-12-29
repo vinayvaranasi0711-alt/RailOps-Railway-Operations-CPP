@@ -1,0 +1,4 @@
+RailOpsApp.exe
+data/
+*.csv
+*.log

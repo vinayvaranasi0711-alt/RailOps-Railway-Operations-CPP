@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build RailOps",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17", "-O2", "-Wall", "-Wextra",
+        "app.cpp", "-mwindows", "-municode",
+        "-lcomctl32", "-luser32", "-lgdi32", "-lshell32",
+        "-o", "RailOpsApp.exe"
+      ],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
